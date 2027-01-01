@@ -49,12 +49,12 @@ The server always exposes virtual port 25565 and bridges it to its real local po
 - `mcel net rename <server name>`: rename the network
 - `mcel node list` / `mcel node set <uri>`: list or change the public node
 - `mcel tstart [alias]` / `mcel tstop` / `mcel trestart`: start, stop or restart the tunnel
-- `mcel rename <alias>`: change the server name / virtual address name
+- `mcel rename <alias>`: change the virtual address name
 - `mcel auto start on|off`: toggle auto-start
 - `mcel server public`: toggle public network mode
 - `mcel status`: show status and node checks
 - `mcel peers`: list connected peers
-- `mcel version` / `mcel help(or mcel)`: version information and help
+- `mcel version` / `mcel help`(or `mcel`): version information and help
 
 ## Source code
 
