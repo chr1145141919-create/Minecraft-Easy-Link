@@ -49,12 +49,12 @@
 - `mcel net rename <服务器名>`：修改网络名
 - `mcel node list` / `mcel node set <uri>`：查看或修改公共节点
 - `mcel tstart [alias]` / `mcel tstop` / `mcel trestart`：开启、关闭、重启隧道
-- `mcel rename <alias>`：修改服务器名 / 虚拟地址名
+- `mcel rename <alias>`：修改虚拟地址名
 - `mcel auto start on|off`：自动启动开关
 - `mcel server public`：切换公共网络模式
 - `mcel status`：查看状态及节点检查
 - `mcel peers`：查看对等节点
-- `mcel version` / `mcel help（或mcel）`：版本信息与帮助
+- `mcel version` / `mcel help（或`mcel`）`：版本信息与帮助
 
 ## 源码
 
