@@ -54,7 +54,7 @@
 - `mcel server public`：切换公共网络模式
 - `mcel status`：查看状态及节点检查
 - `mcel peers`：查看对等节点
-- `mcel version` / `mcel help（或`mcel`）`：版本信息与帮助
+- `mcel version` / `mcel help`（或`mcel`）：版本信息与帮助
 
 ## 源码
 
